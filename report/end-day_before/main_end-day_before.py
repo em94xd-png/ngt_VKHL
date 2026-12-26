@@ -491,3 +491,6 @@ script_config.return_print_default()
 
 # Open Room Discrepancy
 script_config.print_report_before(Room_Discrepancy)
+
+# Open Out of Order by Reason
+script_config.print_report_before(Out_of_Order_by_Reason)
