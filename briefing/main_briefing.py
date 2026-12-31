@@ -687,7 +687,7 @@ gift_shop = os.path.join(script_config.path_.__add__(r"\Downloads"), gift_shop_f
 # Room Upgrade MTD: Config
 script_config.tab_reserve(14)
 time.sleep(1)
-pyautogui.write(f"{script_config.ytd.replace(day=1).strftime("%d%m")}", interval=.01)
+pyautogui.write(f"{script_config.ytd.replace(day=1).strftime("%d%m%y")}", interval=.01)
 pyautogui.press("tab", interval=.01)
 time.sleep(1)
 pyautogui.write(f"{script_config.ytd_dd_mm}", interval=.01)
