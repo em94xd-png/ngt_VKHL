@@ -10,7 +10,7 @@ pyautogui.FAILSAFE = True
 if not os.path.exists(f"{script_config.path_share}"):
      sys.exit()
 
-if not os.path.exists(fr"{script_config.path_share}\Daily's Report\Report {script_config.ytd_yyyy}\{(date.today() - timedelta(days=2)).strftime("%#m")} - {(date.today() - timedelta(days=2)).strftime("%b")} {script_config.ytd_yyyy}\{(date.today() - timedelta(days=2)).strftime("%#d")} {(date.today() - timedelta(days=2)).strftime("%B")}\Package Forecast {(date.today() - timedelta(days=1)).strftime("%d.%m")}.PDF"):
+if not os.path.exists(fr"{script_config.path_share}\Daily's Report\Report {(date.today() - timedelta(days=2)).strftime("%Y")}\{(date.today() - timedelta(days=2)).strftime("%#m")} - {(date.today() - timedelta(days=2)).strftime("%b")} {(date.today() - timedelta(days=2)).strftime("%Y")}\{(date.today() - timedelta(days=2)).strftime("%#d")} {(date.today() - timedelta(days=2)).strftime("%B")}\Package Forecast {(date.today() - timedelta(days=1)).strftime("%d.%m")}.PDF"):
      sys.exit()
 
 # Open Opera
@@ -67,7 +67,7 @@ script_config.print_page_config(2, 1, 1)
 
 Package_Forecast_YTD = f"Package Forecast {(date.today() - timedelta(days=1)).strftime("%d.%m")}"
 
-report_PDF = os.path.join(fr"{script_config.path_share}\Daily's Report\Report {script_config.ytd_yyyy}\{(date.today() - timedelta(days=2)).strftime("%#m")} - {(date.today() - timedelta(days=2)).strftime("%b")} {script_config.ytd_yyyy}\{(date.today() - timedelta(days=2)).strftime("%#d")} {(date.today() - timedelta(days=2)).strftime("%B")}", Package_Forecast_YTD).__add__(".PDF")
+report_PDF = os.path.join(fr"{script_config.path_share}\Daily's Report\Report {(date.today() - timedelta(days=2)).strftime("%Y")}\{(date.today() - timedelta(days=2)).strftime("%#m")} - {(date.today() - timedelta(days=2)).strftime("%b")} {(date.today() - timedelta(days=2)).strftime("%Y")}\{(date.today() - timedelta(days=2)).strftime("%#d")} {(date.today() - timedelta(days=2)).strftime("%B")}", Package_Forecast_YTD).__add__(".PDF")
 report_PDF_to_URL = "file:" + report_PDF.replace("\\", "/")
 subprocess.run(["cmd", "/c", "start", "msedge", report_PDF_to_URL])
 time.sleep(.5)
